@@ -36,7 +36,7 @@ https://www.unixarena.com/2019/06/govmomi-installing-and-configuring-govc-cli-fo
 	6. Now run up 'vcsim' as a background proc: in the shell
 	vcsim & (make a note of the PID)
 	
-	7. Now in the same shell try govc list – see here:
+	7. Now in the same shell try govc list:
 
 ## GOVC and VCSIM on Windows:
 
